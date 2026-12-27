@@ -1,12 +1,12 @@
 <div align="center">
 
-<h3><code>habibtun@github ~ $ ./contributions.sh</code></h3>
+<h3><code>habibetun@github ~ $ ./contributions.sh</code></h3>
 
 <img src="./contrib-heatmap.svg" width="860" alt="Contribution heatmap, last 12 months" />
 
 <br><br>
 
-<h3><code>habibtun@github ~ $ whoami</code></h3>
+<h3><code>habibetun@github ~ $ whoami</code></h3>
 
 <img src="./whoami.svg" width="860" alt="ASCII portrait and info card" />
 
@@ -18,7 +18,7 @@
 
 <br>
 
-<h3><code>habibtun@github ~ $ cat stack.txt</code></h3>
+<h3><code>habibetun@github ~ $ cat stack.txt</code></h3>
 
 <p>
   <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=c9d1d9" alt="Next.js" />
@@ -32,11 +32,11 @@
 
 <br>
 
-<h3><code>habibtun@github ~ $ cat contact.txt</code></h3>
+<h3><code>habibetun@github ~ $ cat contact.txt</code></h3>
 
 <p>
   <a href="https://habib-dev.ir"><img src="https://img.shields.io/badge/Website-habib--dev.ir-39d353?style=for-the-badge&labelColor=161b22&color=0d1117" alt="Website" /></a>
-  <a href="https://github.com/habibtun"><img src="https://img.shields.io/badge/GitHub-habibtun-58a6ff?style=for-the-badge&logo=github&logoColor=c9d1d9&labelColor=161b22&color=0d1117" alt="GitHub" /></a>
+  <a href="https://github.com/habibetun"><img src="https://img.shields.io/badge/GitHub-habibetun-58a6ff?style=for-the-badge&logo=github&logoColor=c9d1d9&labelColor=161b22&color=0d1117" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/habib-behdarvandi-7012152ba"><img src="https://img.shields.io/badge/LinkedIn-Habib%20Behdarvandi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=c9d1d9&labelColor=161b22&color=0d1117" alt="LinkedIn" /></a>
   <a href="mailto:habibbehdarvandi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-habibbehdarvandi.dev@gmail.com-ea4c89?style=for-the-badge&logo=gmail&logoColor=c9d1d9&labelColor=161b22&color=0d1117" alt="Email" /></a>
 </p>
