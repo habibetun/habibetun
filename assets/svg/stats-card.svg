@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-label="GitHub Telemetry for habibetun">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .bar-fill {
+        transform-origin: left center;
+        animation: growBar 0.7s ease-out both;
+      }
+      @keyframes growBar {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="208" rx="14" fill="#070B12" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Left Telemetry Cards -->
+  <text x="28" y="34" fill="#00F2FE" font-size="13" font-weight="700" class="mono">&gt; GITHUB TELEMETRY</text>
+  <line x1="28" y1="44" x2="420" y2="44" stroke="#1E293B" stroke-width="1"/>
+
+  <g transform="translate(28, 60)">
+    <rect x="0" y="0" width="186" height="58" rx="8" fill="#0B1220" stroke="#1E293B"/>
+    <text x="14" y="22" fill="#64748B" font-size="11" class="mono">PUBLIC REPOS</text>
+    <text x="14" y="45" fill="#E2E8F0" font-size="22" font-weight="700" class="mono">16</text>
+
+    <rect x="202" y="0" width="186" height="58" rx="8" fill="#0B1220" stroke="#1E293B"/>
+    <text x="216" y="22" fill="#64748B" font-size="11" class="mono">TOTAL STARS</text>
+    <text x="216" y="45" fill="#39D353" font-size="22" font-weight="700" class="mono">0</text>
+
+    <rect x="0" y="70" width="186" height="58" rx="8" fill="#0B1220" stroke="#1E293B"/>
+    <text x="14" y="92" fill="#64748B" font-size="11" class="mono">FOLLOWERS</text>
+    <text x="14" y="115" fill="#00F2FE" font-size="22" font-weight="700" class="mono">21</text>
+
+    <rect x="202" y="70" width="186" height="58" rx="8" fill="#0B1220" stroke="#1E293B"/>
+    <text x="216" y="92" fill="#64748B" font-size="11" class="mono">LAST SYNC</text>
+    <text x="216" y="115" fill="#94A3B8" font-size="15" font-weight="600" class="mono">2026-12-28</text>
+  </g>
+
+  <!-- Right Language & Stack Mix -->
+  <text x="460" y="34" fill="#39D353" font-size="13" font-weight="700" class="mono">&gt; CORE CAPABILITIES &amp; LANGUAGES</text>
+  <line x1="460" y1="44" x2="865" y2="44" stroke="#1E293B" stroke-width="1"/>
+  <g transform="translate(460, 58)">
+      <text x="0" y="0" fill="#CBD5E1" font-size="12" class="mono">TypeScript</text>
+      <text x="405" y="0" text-anchor="end" fill="#00F2FE" font-size="12" font-weight="700" class="mono">75%</text>
+      <rect x="0" y="8" width="405" height="7" rx="3.5" fill="#0F172A"/>
+      <rect x="0" y="8" width="240" height="7" rx="3.5" fill="#00F2FE" class="bar-fill" style="animation-delay:0.1s"/>
+    </g><g transform="translate(460, 92)">
+      <text x="0" y="0" fill="#CBD5E1" font-size="12" class="mono">Go</text>
+      <text x="405" y="0" text-anchor="end" fill="#39D353" font-size="12" font-weight="700" class="mono">12%</text>
+      <rect x="0" y="8" width="405" height="7" rx="3.5" fill="#0F172A"/>
+      <rect x="0" y="8" width="38" height="7" rx="3.5" fill="#39D353" class="bar-fill" style="animation-delay:0.2s"/>
+    </g><g transform="translate(460, 126)">
+      <text x="0" y="0" fill="#CBD5E1" font-size="12" class="mono">Python</text>
+      <text x="405" y="0" text-anchor="end" fill="#38BDF8" font-size="12" font-weight="700" class="mono">6%</text>
+      <rect x="0" y="8" width="405" height="7" rx="3.5" fill="#0F172A"/>
+      <rect x="0" y="8" width="19" height="7" rx="3.5" fill="#38BDF8" class="bar-fill" style="animation-delay:0.3s"/>
+    </g><g transform="translate(460, 160)">
+      <text x="0" y="0" fill="#CBD5E1" font-size="12" class="mono">JavaScript</text>
+      <text x="405" y="0" text-anchor="end" fill="#A855F7" font-size="12" font-weight="700" class="mono">6%</text>
+      <rect x="0" y="8" width="405" height="7" rx="3.5" fill="#0F172A"/>
+      <rect x="0" y="8" width="19" height="7" rx="3.5" fill="#A855F7" class="bar-fill" style="animation-delay:0.4s"/>
+    </g>
+</svg>
